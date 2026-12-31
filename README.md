@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 10 problems · 0 labs · 2 math · 0 intuition
+**13** solved · 10 problems · 0 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-31 | [solution](math/0007-vector-operations) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-31 | [solution](math/0008-vector-norms-and-linear-independence) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-31 | [solution](intuition/match-score-match-score) |
 
 ---
 
